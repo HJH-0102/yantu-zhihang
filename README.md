@@ -39,4 +39,4 @@
 
 ## 许可与素材
 
-仓库当前未附独立的开源许可证。依赖和第三方素材沿用各自的许可及署名；院校图标的来源记录见[图标来源文件](apps/desktop/src/data/schoolLogoSources.json)。
+研途智航项目团队自行开发的代码采用 [MIT 许可证](LICENSE)。第三方依赖和素材不在此授权范围内，沿用各自的许可与署名要求。院校图标的来源见[图标来源文件](apps/desktop/src/data/schoolLogoSources.json)。
