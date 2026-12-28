@@ -1,0 +1,25 @@
+.browser-page{height:calc(100vh - 136px);min-height:500px;display:grid;grid-template-rows:auto auto auto minmax(0,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.browser-toolbar{height:44px;display:flex;align-items:center;gap:4px;padding:0 8px;border-bottom:1px solid var(--line);background:var(--surface)}
+.browser-toolbar .icon-button:disabled{opacity:.35}
+.browser-address{height:30px;min-width:120px;flex:1;display:flex;align-items:center;gap:7px;padding:0 9px;border:1px solid var(--line);border-radius:5px;background:var(--surface-2);color:var(--green)}
+.browser-address span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size: var(--type-label)}
+.browser-load-label{max-width:260px;display:flex;align-items:center;gap:5px;padding:0 7px;color:var(--green);font-size: var(--type-caption);white-space:nowrap}
+.browser-load-label svg{flex:none;animation:browser-spin .9s linear infinite}
+.browser-load-label.slow{color:#a26716}
+.browser-source{display:flex;align-items:center;gap:5px;padding:0 6px;color:var(--muted);font-size: var(--type-caption);white-space:nowrap}
+.browser-evidence-bar{min-height:50px;display:grid;grid-template-columns:minmax(220px,1fr) auto auto;align-items:center;gap:16px;padding:7px 12px;border-bottom:1px solid var(--line);background:#f3f8f6}
+.browser-evidence-bar>div:first-child{display:flex;align-items:center;gap:8px;color:var(--green)}
+.browser-evidence-bar strong,.browser-evidence-bar small{display:block}
+.browser-evidence-bar strong{font-size: var(--type-label)}
+.browser-evidence-bar small{margin-top:2px;color:var(--muted);font-size: var(--type-caption-xs)}
+.evidence-policy{display:flex;gap:12px;color:var(--muted);font-size: var(--type-caption)}
+.browser-notices:empty{height:0}
+.browser-content{position:relative;min-height:0}
+.browser-content webview{width:100%;height:100%;display:flex}
+.browser-loading{position:absolute;top:0;right:0;left:0;height:3px;z-index:2;overflow:hidden;background:#e9f1ef;pointer-events:none}
+.browser-loading span{position:absolute;inset:0 auto 0 -35%;width:35%;background:var(--green);animation:browser-progress 1.15s ease-in-out infinite}
+.browser-loading.slow span{background:#d39a43;animation-duration:1.8s}
+@keyframes browser-spin{to{transform:rotate(360deg)}}
+@keyframes browser-progress{0%{left:-35%}100%{left:100%}}
+@media (max-width:1240px){.browser-load-label{max-width:180px;overflow:hidden;text-overflow:ellipsis}.browser-source{display:none}}
+@media (max-width:1040px){.browser-load-label{max-width:none;padding:0 4px;font-size:0}.browser-load-label svg{width:15px;height:15px}.evidence-policy{display:none}.browser-evidence-bar{grid-template-columns:minmax(180px,1fr) auto}}

@@ -1,0 +1,979 @@
+{
+  "source_name": "中国教育在线高校数据库",
+  "source_api": "https://api.eol.cn/gkcx/api/",
+  "image_template": "https://static-data.gaokao.cn/upload/logo/{school_id}.png",
+  "matched_count": 147,
+  "failed_schools": [],
+  "items": [
+    {
+      "school_name": "北京大学",
+      "matched_name": "北京大学",
+      "school_id": 31,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/31.png"
+    },
+    {
+      "school_name": "中国人民大学",
+      "matched_name": "中国人民大学",
+      "school_id": 46,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/46.png"
+    },
+    {
+      "school_name": "清华大学",
+      "matched_name": "清华大学",
+      "school_id": 140,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/140.png"
+    },
+    {
+      "school_name": "北京交通大学",
+      "matched_name": "北京交通大学",
+      "school_id": 38,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/38.png"
+    },
+    {
+      "school_name": "北京工业大学",
+      "matched_name": "北京工业大学",
+      "school_id": 30,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/30.png"
+    },
+    {
+      "school_name": "北京航空航天大学",
+      "matched_name": "北京航空航天大学",
+      "school_id": 47,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/47.png"
+    },
+    {
+      "school_name": "北京理工大学",
+      "matched_name": "北京理工大学",
+      "school_id": 143,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/143.png"
+    },
+    {
+      "school_name": "北京科技大学",
+      "matched_name": "北京科技大学",
+      "school_id": 144,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/144.png"
+    },
+    {
+      "school_name": "北京化工大学",
+      "matched_name": "北京化工大学",
+      "school_id": 556,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/556.png"
+    },
+    {
+      "school_name": "北京邮电大学",
+      "matched_name": "北京邮电大学",
+      "school_id": 48,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/48.png"
+    },
+    {
+      "school_name": "中国农业大学",
+      "matched_name": "中国农业大学",
+      "school_id": 557,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/557.png"
+    },
+    {
+      "school_name": "北京林业大学",
+      "matched_name": "北京林业大学",
+      "school_id": 43,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/43.png"
+    },
+    {
+      "school_name": "北京协和医学院",
+      "matched_name": "北京协和医学院",
+      "school_id": 573,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/573.png"
+    },
+    {
+      "school_name": "北京中医药大学",
+      "matched_name": "北京中医药大学",
+      "school_id": 49,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/49.png"
+    },
+    {
+      "school_name": "北京师范大学",
+      "matched_name": "北京师范大学",
+      "school_id": 52,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/52.png"
+    },
+    {
+      "school_name": "首都师范大学",
+      "matched_name": "首都师范大学",
+      "school_id": 589,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/589.png"
+    },
+    {
+      "school_name": "北京外国语大学",
+      "matched_name": "北京外国语大学",
+      "school_id": 39,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/39.png"
+    },
+    {
+      "school_name": "中国传媒大学",
+      "matched_name": "中国传媒大学",
+      "school_id": 558,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/558.png"
+    },
+    {
+      "school_name": "中央财经大学",
+      "matched_name": "中央财经大学",
+      "school_id": 566,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/566.png"
+    },
+    {
+      "school_name": "对外经济贸易大学",
+      "matched_name": "对外经济贸易大学",
+      "school_id": 53,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/53.png"
+    },
+    {
+      "school_name": "外交学院",
+      "matched_name": "外交学院",
+      "school_id": 581,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/581.png"
+    },
+    {
+      "school_name": "中国人民公安大学",
+      "matched_name": "中国人民公安大学",
+      "school_id": 576,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/576.png"
+    },
+    {
+      "school_name": "北京体育大学",
+      "matched_name": "北京体育大学",
+      "school_id": 866,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/866.png"
+    },
+    {
+      "school_name": "中央音乐学院",
+      "matched_name": "中央音乐学院",
+      "school_id": 40,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/40.png"
+    },
+    {
+      "school_name": "中国音乐学院",
+      "matched_name": "中国音乐学院",
+      "school_id": 571,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/571.png"
+    },
+    {
+      "school_name": "中央美术学院",
+      "matched_name": "中央美术学院",
+      "school_id": 564,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/564.png"
+    },
+    {
+      "school_name": "中央戏剧学院",
+      "matched_name": "中央戏剧学院",
+      "school_id": 562,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/562.png"
+    },
+    {
+      "school_name": "中央民族大学",
+      "matched_name": "中央民族大学",
+      "school_id": 45,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/45.png"
+    },
+    {
+      "school_name": "中国政法大学",
+      "matched_name": "中国政法大学",
+      "school_id": 569,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/569.png"
+    },
+    {
+      "school_name": "南开大学",
+      "matched_name": "南开大学",
+      "school_id": 59,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/59.png"
+    },
+    {
+      "school_name": "天津大学",
+      "matched_name": "天津大学",
+      "school_id": 60,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/60.png"
+    },
+    {
+      "school_name": "天津工业大学",
+      "matched_name": "天津工业大学",
+      "school_id": 80,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/80.png"
+    },
+    {
+      "school_name": "天津医科大学",
+      "matched_name": "天津医科大学",
+      "school_id": 78,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/78.png"
+    },
+    {
+      "school_name": "天津中医药大学",
+      "matched_name": "天津中医药大学",
+      "school_id": 89,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/89.png"
+    },
+    {
+      "school_name": "华北电力大学",
+      "matched_name": "华北电力大学（北京）",
+      "school_id": 831,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/831.png"
+    },
+    {
+      "school_name": "河北工业大学",
+      "matched_name": "河北工业大学",
+      "school_id": 41,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/41.png"
+    },
+    {
+      "school_name": "山西大学",
+      "matched_name": "山西大学",
+      "school_id": 262,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/262.png"
+    },
+    {
+      "school_name": "太原理工大学",
+      "matched_name": "太原理工大学",
+      "school_id": 139,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/139.png"
+    },
+    {
+      "school_name": "内蒙古大学",
+      "matched_name": "内蒙古大学",
+      "school_id": 32,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/32.png"
+    },
+    {
+      "school_name": "辽宁大学",
+      "matched_name": "辽宁大学",
+      "school_id": 50,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/50.png"
+    },
+    {
+      "school_name": "大连理工大学",
+      "matched_name": "大连理工大学",
+      "school_id": 138,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/138.png"
+    },
+    {
+      "school_name": "东北大学",
+      "matched_name": "东北大学",
+      "school_id": 134,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/134.png"
+    },
+    {
+      "school_name": "大连海事大学",
+      "matched_name": "大连海事大学",
+      "school_id": 33,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/33.png"
+    },
+    {
+      "school_name": "吉林大学",
+      "matched_name": "吉林大学",
+      "school_id": 122,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/122.png"
+    },
+    {
+      "school_name": "延边大学",
+      "matched_name": "延边大学",
+      "school_id": 129,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/129.png"
+    },
+    {
+      "school_name": "东北师范大学",
+      "matched_name": "东北师范大学",
+      "school_id": 142,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/142.png"
+    },
+    {
+      "school_name": "哈尔滨工业大学",
+      "matched_name": "哈尔滨工业大学",
+      "school_id": 34,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/34.png"
+    },
+    {
+      "school_name": "哈尔滨工程大学",
+      "matched_name": "哈尔滨工程大学",
+      "school_id": 124,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/124.png"
+    },
+    {
+      "school_name": "东北农业大学",
+      "matched_name": "东北农业大学",
+      "school_id": 137,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/137.png"
+    },
+    {
+      "school_name": "东北林业大学",
+      "matched_name": "东北林业大学",
+      "school_id": 419,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/419.png"
+    },
+    {
+      "school_name": "复旦大学",
+      "matched_name": "复旦大学",
+      "school_id": 132,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/132.png"
+    },
+    {
+      "school_name": "同济大学",
+      "matched_name": "同济大学",
+      "school_id": 73,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/73.png"
+    },
+    {
+      "school_name": "上海交通大学",
+      "matched_name": "上海交通大学",
+      "school_id": 125,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/125.png"
+    },
+    {
+      "school_name": "华东理工大学",
+      "matched_name": "华东理工大学",
+      "school_id": 133,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/133.png"
+    },
+    {
+      "school_name": "东华大学",
+      "matched_name": "东华大学",
+      "school_id": 135,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/135.png"
+    },
+    {
+      "school_name": "上海海洋大学",
+      "matched_name": "上海海洋大学",
+      "school_id": 309,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/309.png"
+    },
+    {
+      "school_name": "上海中医药大学",
+      "matched_name": "上海中医药大学",
+      "school_id": 310,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/310.png"
+    },
+    {
+      "school_name": "华东师范大学",
+      "matched_name": "华东师范大学",
+      "school_id": 131,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/131.png"
+    },
+    {
+      "school_name": "上海外国语大学",
+      "matched_name": "上海外国语大学",
+      "school_id": 136,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/136.png"
+    },
+    {
+      "school_name": "上海财经大学",
+      "matched_name": "上海财经大学",
+      "school_id": 130,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/130.png"
+    },
+    {
+      "school_name": "上海体育学院",
+      "matched_name": "上海体育大学",
+      "school_id": 324,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/324.png"
+    },
+    {
+      "school_name": "上海音乐学院",
+      "matched_name": "上海音乐学院",
+      "school_id": 326,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/326.png"
+    },
+    {
+      "school_name": "上海大学",
+      "matched_name": "上海大学",
+      "school_id": 76,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/76.png"
+    },
+    {
+      "school_name": "南京大学",
+      "matched_name": "南京大学",
+      "school_id": 111,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/111.png"
+    },
+    {
+      "school_name": "苏州大学",
+      "matched_name": "苏州大学",
+      "school_id": 118,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/118.png"
+    },
+    {
+      "school_name": "东南大学",
+      "matched_name": "东南大学",
+      "school_id": 109,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/109.png"
+    },
+    {
+      "school_name": "南京航空航天大学",
+      "matched_name": "南京航空航天大学",
+      "school_id": 77,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/77.png"
+    },
+    {
+      "school_name": "南京理工大学",
+      "matched_name": "南京理工大学",
+      "school_id": 112,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/112.png"
+    },
+    {
+      "school_name": "中国矿业大学",
+      "matched_name": "中国矿业大学",
+      "school_id": 110,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/110.png"
+    },
+    {
+      "school_name": "南京邮电大学",
+      "matched_name": "南京邮电大学",
+      "school_id": 160,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/160.png"
+    },
+    {
+      "school_name": "河海大学",
+      "matched_name": "河海大学",
+      "school_id": 116,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/116.png"
+    },
+    {
+      "school_name": "江南大学",
+      "matched_name": "江南大学",
+      "school_id": 86,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/86.png"
+    },
+    {
+      "school_name": "南京林业大学",
+      "matched_name": "南京林业大学",
+      "school_id": 169,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/169.png"
+    },
+    {
+      "school_name": "南京信息工程大学",
+      "matched_name": "南京信息工程大学",
+      "school_id": 166,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/166.png"
+    },
+    {
+      "school_name": "南京农业大学",
+      "matched_name": "南京农业大学",
+      "school_id": 113,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/113.png"
+    },
+    {
+      "school_name": "南京医科大学",
+      "matched_name": "南京医科大学",
+      "school_id": 168,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/168.png"
+    },
+    {
+      "school_name": "南京中医药大学",
+      "matched_name": "南京中医药大学",
+      "school_id": 162,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/162.png"
+    },
+    {
+      "school_name": "中国药科大学",
+      "matched_name": "中国药科大学",
+      "school_id": 117,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/117.png"
+    },
+    {
+      "school_name": "南京师范大学",
+      "matched_name": "南京师范大学",
+      "school_id": 115,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/115.png"
+    },
+    {
+      "school_name": "浙江大学",
+      "matched_name": "浙江大学",
+      "school_id": 114,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/114.png"
+    },
+    {
+      "school_name": "中国美术学院",
+      "matched_name": "中国美术学院",
+      "school_id": 259,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/259.png"
+    },
+    {
+      "school_name": "安徽大学",
+      "matched_name": "安徽大学",
+      "school_id": 67,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/67.png"
+    },
+    {
+      "school_name": "中国科学技术大学",
+      "matched_name": "中国科学技术大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "合肥工业大学",
+      "matched_name": "合肥工业大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%90%88%E8%82%A5%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "厦门大学",
+      "matched_name": "厦门大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "福州大学",
+      "matched_name": "福州大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E7%A6%8F%E5%B7%9E%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "南昌大学",
+      "matched_name": "南昌大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%97%E6%98%8C%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "山东大学",
+      "matched_name": "山东大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%B1%B1%E4%B8%9C%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中国海洋大学",
+      "matched_name": "中国海洋大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E6%B5%B7%E6%B4%8B%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中国石油大学（华东）",
+      "matched_name": "中国石油大学（华东）",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E7%9F%B3%E6%B2%B9%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%8D%8E%E4%B8%9C%EF%BC%89.jpg"
+    },
+    {
+      "school_name": "郑州大学",
+      "matched_name": "郑州大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E9%83%91%E5%B7%9E%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "河南大学",
+      "matched_name": "河南大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%B2%B3%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "武汉大学",
+      "matched_name": "武汉大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "华中科技大学",
+      "matched_name": "华中科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中国地质大学（武汉）",
+      "matched_name": "中国地质大学（武汉）",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E8%B4%A8%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%AD%A6%E6%B1%89%EF%BC%89.jpg"
+    },
+    {
+      "school_name": "武汉理工大学",
+      "matched_name": "武汉理工大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%AD%A6%E6%B1%89%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "华中师范大学",
+      "matched_name": "华中师范大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%8E%E4%B8%AD%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中南财经政法大学",
+      "matched_name": "中南财经政法大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%8D%97%E8%B4%A2%E7%BB%8F%E6%94%BF%E6%B3%95%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "湘潭大学",
+      "matched_name": "湘潭大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%B9%98%E6%BD%AD%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "湖南大学",
+      "matched_name": "湖南大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%B9%96%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中南大学",
+      "matched_name": "中南大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "湖南师范大学",
+      "matched_name": "湖南师范大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%B9%96%E5%8D%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "华南理工大学",
+      "matched_name": "华南理工大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "华南农业大学",
+      "matched_name": "华南农业大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "广州医科大学",
+      "matched_name": "广州医科大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%B9%BF%E5%B7%9E%E5%8C%BB%E7%A7%91%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "广西大学",
+      "matched_name": "广西大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%B9%BF%E8%A5%BF%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "四川大学",
+      "matched_name": "四川大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "重庆大学",
+      "matched_name": "重庆大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E9%87%8D%E5%BA%86%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西南交通大学",
+      "matched_name": "西南交通大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%8D%97%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "电子科技大学",
+      "matched_name": "电子科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西南石油大学",
+      "matched_name": "西南石油大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%8D%97%E7%9F%B3%E6%B2%B9%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "成都理工大学",
+      "matched_name": "成都理工大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%88%90%E9%83%BD%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "四川农业大学",
+      "matched_name": "四川农业大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%9B%9B%E5%B7%9D%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "成都中医药大学",
+      "matched_name": "成都中医药大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E6%88%90%E9%83%BD%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西南财经大学",
+      "matched_name": "西南财经大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%8D%97%E8%B4%A2%E7%BB%8F%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "贵州大学",
+      "matched_name": "贵州大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%B4%B5%E5%B7%9E%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "云南大学",
+      "matched_name": "云南大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%BA%91%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西安交通大学",
+      "matched_name": "西安交通大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西北工业大学",
+      "matched_name": "西北工业大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西安电子科技大学",
+      "matched_name": "西安电子科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西北农林科技大学",
+      "matched_name": "西北农林科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E8%A5%BF%E5%8C%97%E5%86%9C%E6%9E%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "陕西师范大学",
+      "matched_name": "陕西师范大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E9%99%95%E8%A5%BF%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "兰州大学",
+      "matched_name": "兰州大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%85%B0%E5%B7%9E%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "青海大学",
+      "matched_name": "青海大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E9%9D%92%E6%B5%B7%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "宁夏大学",
+      "matched_name": "宁夏大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%AE%81%E5%A4%8F%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "石河子大学",
+      "matched_name": "石河子大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E7%9F%B3%E6%B2%B3%E5%AD%90%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中国矿业大学（北京）",
+      "matched_name": "中国矿业大学（北京）",
+      "school_id": 1006,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/1006.png"
+    },
+    {
+      "school_name": "中国石油大学（北京）",
+      "matched_name": "中国石油大学（北京）",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E7%9F%B3%E6%B2%B9%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%8C%97%E4%BA%AC%EF%BC%89.jpg"
+    },
+    {
+      "school_name": "中国地质大学（北京）",
+      "matched_name": "中国地质大学（北京）",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E8%B4%A8%E5%A4%A7%E5%AD%A6%EF%BC%88%E5%8C%97%E4%BA%AC%EF%BC%89.jpg"
+    },
+    {
+      "school_name": "宁波大学",
+      "matched_name": "宁波大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%AE%81%E6%B3%A2%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "南方科技大学",
+      "matched_name": "南方科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E5%8D%97%E6%96%B9%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "上海科技大学",
+      "matched_name": "上海科技大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中国科学院大学",
+      "matched_name": "中国科学院大学",
+      "source_repository": "https://github.com/dashjay/UniversityBadge",
+      "image_url": "https://raw.githubusercontent.com/dashjay/UniversityBadge/master/Badges_origin/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "国防科技大学",
+      "matched_name": "中国人民解放军国防科技大学",
+      "school_id": 939,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/939.png"
+    },
+    {
+      "school_name": "空军军医大学",
+      "matched_name": "中国人民解放军空军军医大学",
+      "school_id": 937,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/937.png"
+    },
+    {
+      "school_name": "华中农业大学",
+      "matched_name": "华中农业大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E5%8D%8E%E4%B8%AD%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "中山大学",
+      "matched_name": "中山大学",
+      "school_id": 104,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/104.png"
+    },
+    {
+      "school_name": "暨南大学",
+      "matched_name": "暨南大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E6%9A%A8%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "广州中医药大学",
+      "matched_name": "广州中医药大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E5%B9%BF%E5%B7%9E%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "华南师范大学",
+      "matched_name": "华南师范大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E5%8D%8E%E5%8D%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "海南大学",
+      "matched_name": "海南大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E6%B5%B7%E5%8D%97%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西南大学",
+      "matched_name": "西南大学",
+      "school_id": 934,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/934.png"
+    },
+    {
+      "school_name": "西藏大学",
+      "matched_name": "西藏大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E8%A5%BF%E8%97%8F%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "西北大学",
+      "matched_name": "西北大学",
+      "school_id": 37,
+      "source_api": "https://api.eol.cn/gkcx/api/",
+      "image_url": "https://static-data.gaokao.cn/upload/logo/37.png"
+    },
+    {
+      "school_name": "长安大学",
+      "matched_name": "长安大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E9%95%BF%E5%AE%89%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "新疆大学",
+      "matched_name": "新疆大学",
+      "source_repository": "https://github.com/863379105/BadgeSpider",
+      "image_url": "https://raw.githubusercontent.com/863379105/BadgeSpider/master/Badges/%E6%96%B0%E7%96%86%E5%A4%A7%E5%AD%A6.jpg"
+    },
+    {
+      "school_name": "海军军医大学",
+      "matched_name": "海军军医大学",
+      "source_official_website": "https://www.smmu.edu.cn/",
+      "image_url": "https://www.smmu.edu.cn/_upload/tpl/00/1e/30/template30/images/logo.png"
+    }
+  ]
+}

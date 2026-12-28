@@ -1,0 +1,5 @@
+.resource-evidence > span { flex: 1; }
+.resource-feedback { display: flex; gap: 4px; }
+.resource-feedback button { height: 25px; display: flex; align-items: center; gap: 3px; border: 1px solid #b9ddce; border-radius: 4px; background: var(--surface); color: #26745c; padding: 0 6px; font-size: var(--type-micro); }
+.feedback-recorded { display: flex; align-items: center; gap: 4px; font-size: var(--type-micro); color: var(--green); }
+.resource-complete-button{height:25px;display:flex;align-items:center;gap:4px;margin-left:auto;border:0;border-radius:4px;background:var(--blue);color:white;padding:0 8px;font-size: var(--type-micro)}.resource-mastery-change{display:flex;align-items:center;gap:4px;margin-left:auto;color:var(--green);font-size: var(--type-micro)}.resource-mastery-change span,.resource-mastery-change small{display:block}.resource-mastery-change small{margin-top:1px;color:var(--muted)}
