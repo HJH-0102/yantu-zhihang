@@ -30,7 +30,12 @@ def test_semantic_sections_follow_heading_boundaries_instead_of_whole_document_p
 
 @pytest.mark.skipif(os.name != "nt", reason="Windows Media OCR is Windows-only")
 def test_image_only_pdf_uses_windows_ocr(tmp_path: Path) -> None:
-    pytest.importorskip("winrt.windows.media.ocr")
+    ocr = pytest.importorskip("winrt.windows.media.ocr")
+    if not any(
+        language.language_tag.lower().startswith("zh")
+        for language in ocr.OcrEngine.available_recognizer_languages
+    ):
+        pytest.skip("Windows Chinese OCR language pack is not installed")
     source = fitz.open()
     page = source.new_page(width=720, height=480)
     page.insert_text((80, 220), "DATA STRUCTURE 408", fontsize=44)
