@@ -39,4 +39,4 @@
 
 ## 许可与素材
 
-研途智航自有代码采用 [MIT 许可证](LICENSE)，版权落款为 `HJH-0102`。第三方依赖和素材沿用各自的许可与署名要求。院校图标的来源见[图标来源文件](apps/desktop/src/data/schoolLogoSources.json)。
+研途智航自有代码采用 [MIT 许可证](LICENSE)。第三方依赖和素材沿用各自的许可与署名要求。院校图标的来源见[图标来源文件](apps/desktop/src/data/schoolLogoSources.json)。
