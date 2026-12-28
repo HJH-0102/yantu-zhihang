@@ -1,39 +1,54 @@
-# 研途智航——计算机考研智能伴学系统
+# 研途智航
 
-## 第十五届“中国软件杯”大赛A3赛题项目
+## 面向计算机考研 408 的智能伴学系统
 
-研途智航是一款面向计算机考研 408 的桌面伴学工具。它把课程资料、题库练习、错题、AI 辅导和备考计划连接起来，让作答与复盘记录可以用于安排下一步学习。代码实验室和算法模拟用于查看程序运行结果和算法过程。
+研途智航是一款 Windows 桌面应用，覆盖数据结构、计算机组成原理、操作系统和计算机网络。系统把课程资料、题库练习、错题复盘、AI 辅导与备考计划连接起来：一次作答留下的记录，可以用于定位薄弱点、安排后续练习，并在复习时回看。
 
-桌面端使用 Electron、Vue 和 Vite；本地服务使用 FastAPI、SQLAlchemy 和 SQLite。首次启动自动初始化示例数据。
+项目背景：**第十五届“中国软件杯”大赛A3赛题项目**。学习流程、实现范围和验证记录见[项目简介与验证结果](docs/project-profile.md)。第一次使用可直接查看[从源码运行与构建](docs/deployment.md)。
 
-## 从源码运行
+![研途智航总览：展示示例学习状态、任务与考研进度](docs/images/dashboard.jpg)
 
-环境：Windows x64、Python 3.12、Node.js 24、pnpm 11、uv。在仓库根目录打开 PowerShell：
+## 功能
 
-```powershell
-$env:UV_PROJECT_ENVIRONMENT = (Join-Path $PWD '.venv')
-uv sync --project apps/backend --locked --python 3.12 --extra import --extra test --extra build
-pnpm --dir apps/desktop install --frozen-lockfile
-$env:YANTU_PYTHON = (Resolve-Path .venv/Scripts/python.exe).Path
-pnpm --dir apps/desktop run dev
-```
+- **课程学习与资料检索**：按 408 四门课程组织章节和知识点，提供课程工作台、知识图谱和知识卡片；可导入本地资料、建立索引并回查问答引用。
+- **题库训练与错题复盘**：支持题库练习和模拟考试。作答结果可进入错题与学习记录，供复盘和后续任务安排参考。
+- **研途助手与跨窗口搜题**：支持直接问答和分步辅导，可从桌面悬浮入口框选题目；在回答引用本地资料时，可查看来源。
+- **备考计划与数字分身**：查看学习任务、进度及学习画像。用户确认后，建议可纳入备考计划；画像可回看相关学习证据。
+- **资源工坊与计算机实践**：可按知识点生成交互课件、思维导图、学习音频和分层练习；可在代码实验室运行代码、查看评审，并通过 408 模拟器观察算法过程。
+- **择校与复试**：支持查看院校和专业信息、对比备选院校，以及进行复试模拟。
 
-Electron 会启动本地后端。模型服务可在「设置 → 通用与 AI」中选择 DeepSeek 或讯飞星火并填写自己的密钥。语音功能如使用讯飞，按对应功能填写自己的服务凭据。仓库不包含任何预置服务账号或密钥。
+## 界面展示
 
-## 测试与构建
+下图取自公开源码构建的应用，使用首次启动初始化的示例数据。
 
-```powershell
-Push-Location apps/backend
-try { & ../../.venv/Scripts/python.exe -m pytest -ra } finally { Pop-Location }
-pnpm --dir apps/desktop test
-pnpm --dir apps/desktop build
-powershell -ExecutionPolicy Bypass -File scripts/build.ps1
-```
+### 课程知识图谱 · 数据结构知识点关联
 
-最后一条命令生成 Windows 可运行目录 `apps/desktop/release/win-unpacked/`；加 `-Installer` 可生成安装器。公开仓库仅提供源码，构建产物在本地生成。依赖本地编译器或未随源码分发的题库、教材的测试，在对应资源缺失时会跳过。
+![数据结构课程知识图谱，展示课程知识点和关联关系](docs/images/knowledge-graph.jpg)
 
-## 可选配置
+### 代码实验室 · 编写、运行与评审
 
-- **本地向量检索**：准备 FastEmbed 兼容的 `BAAI/bge-small-zh-v1.5` 中文 ONNX 模型（Qdrant 发布的优化版），将含 `model_optimized.onnx`、`tokenizer.json` 和相关配置文件的目录放在 `apps/backend/models/fast-bge-small-zh-v1.5/`，或启动前设置 `YANTU_EMBEDDING_MODEL_DIR`。未配置时仍可使用全文检索。
-- **C/C++ 运行**：安装 MSYS2 UCRT64 MinGW-w64 GCC，将 `ucrt64/bin` 加入 `PATH`，或设置 `YANTU_TOOLCHAIN_DIR` 指向该目录。Python 运行使用应用配置的解释器。仅运行自己编写或信任的代码。
-- **学习资料**：可在资料中心导入自己的文档。公开副本以源码生成的示例题启动，不附带比赛真题汇总、第三方教材快照或个人学习数据。
+![代码实验室，展示快速排序练习、代码编辑区和测试结果](docs/images/code-lab.jpg)
+
+图中使用已配置的 C 编译器运行快速排序示例，两个内置用例均通过。
+
+## 技术实现
+
+| 层次 | 实现 |
+| --- | --- |
+| 桌面端 | Electron、Vue 3、TypeScript、Vite、Pinia |
+| 本地服务与数据 | FastAPI、Uvicorn、SQLAlchemy、Alembic、SQLite |
+| 资料解析与检索 | 文档解析与分块、SQLite FTS5 中文全文检索、可选 FastEmbed 中文向量检索 |
+| AI 辅导与学习流程 | DeepSeek / 讯飞星火可配置接入；规则路由、Pydantic 结构化结果、运行记录与状态写回 |
+| 构建与验证 | uv、pnpm、PyInstaller、electron-builder、pytest、Vitest |
+
+目录结构、服务配置、开发测试和 Windows 打包步骤见[从源码运行与构建](docs/deployment.md)。
+
+## 源码与验证
+
+仓库包含桌面端、本地后端、数据库迁移、依赖锁定文件、构建脚本和自动化测试。首次启动会初始化示例数据；公开副本不含个人学习数据库、服务密钥、模型权重或 C/C++ 工具链。
+
+首次公开发布的验证中，后端 **103 项通过、3 项跳过**，桌面端 **17 个文件、36 项通过**。Windows 可运行目录构建成功，使用新配置启动后，本地服务、SQLite 和 408 四门课程均可用。测试范围和跳过原因见[项目简介与验证结果](docs/project-profile.md)。
+
+## 许可与素材
+
+仓库当前未附独立的开源许可证。依赖和第三方素材沿用各自的许可及署名；院校图标的来源记录见[图标来源文件](apps/desktop/src/data/schoolLogoSources.json)。
