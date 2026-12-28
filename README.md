@@ -3,6 +3,8 @@
 ## 面向计算机考研 408 的智能伴学系统
 
 [![YanTu CI](https://github.com/HJH-0102/yantu-zhihang/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HJH-0102/yantu-zhihang/actions/workflows/ci.yml)
+[![MIT 许可证](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D4)](docs/deployment.md)
 
 研途智航是一款 Windows 桌面应用，覆盖数据结构、计算机组成原理、操作系统和计算机网络。系统把课程资料、题库练习、错题复盘、AI 辅导与备考计划连接起来：一次作答留下的记录，可以用于定位薄弱点、安排后续练习，并在复习时回看。
 
